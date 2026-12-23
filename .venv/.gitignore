@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset
+*.gz
+
+# OS
+.DS_Store
+Thumbs.db
